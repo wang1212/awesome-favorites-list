@@ -136,6 +136,7 @@ _Material Resources._
   - [Google Noto Fonts](https://www.google.com/get/noto/) - 免费可供所有人使用的，支持全球大部分语言的字体，**Google 发布**。
   - [Fontshare](https://www.fontshare.com/) - 可免费商用的字体集合。
   - [Fontsource](https://fontsource.org/) - 开源字体资源，提供 CDN、npm 包。
+  - [Allo](https://github.com/joshpuckett/allo) - 基于 Inter 重新绘制，三轴可变字体，**开源、可免费商用**。
 
 - 图标工具
   - [Free Favicon Maker](https://formito.com/tools/favicon) - SVG 图标制作。
