@@ -1,3 +1,8 @@
+---
+title: WebAssembly
+description: WebAssembly 学习资源、工具链与示例项目。
+---
+
 <div align="center">
   <h1>Awesome-WebAssembly-List</h1>
 

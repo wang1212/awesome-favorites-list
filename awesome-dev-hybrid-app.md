@@ -1,3 +1,8 @@
+---
+title: 混合应用
+description: 混合应用（Hybrid App）开发框架、工具与资源。
+---
+
 <div align="center">
   <h1>Awesome-Hybrid-App-List</h1>
 

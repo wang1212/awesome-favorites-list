@@ -1,3 +1,8 @@
+---
+title: 软件
+description: 开源软件、免费软件与常用桌面/移动端工具推荐。
+---
+
 <div align="center">
   <h1>Awesome-Software</h1>
 

@@ -1,3 +1,8 @@
+---
+title: 设计资源
+description: 精选设计资源、灵感网站、配色、图标、插画与设计工具收藏列表。
+---
+
 <div align="center">
   <h1>Awesome-Design-List</h1>
 

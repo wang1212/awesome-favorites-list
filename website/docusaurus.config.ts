@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Awesome Favorites List',
-  tagline: 'awesome open source projects, websites, books, software etc.',
+  tagline: '精选开源项目、网站、书籍、软件等资源。',
   // favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
@@ -19,6 +19,20 @@ const config: Config = {
   projectName: 'awesome-favorites-list', // Usually your repo name.
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
+
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: { name: 'author', content: '不如怀念' },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'keywords',
+        content: 'awesome list, 收藏列表, 开源项目, 网站, 书籍, 软件, 开发资源',
+      },
+    },
+  ],
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -143,7 +157,7 @@ const config: Config = {
         //   ],
         // },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} 不如怀念`,
     },
     tableOfContents: {
       minHeadingLevel: 2,

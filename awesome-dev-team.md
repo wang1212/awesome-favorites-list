@@ -1,3 +1,8 @@
+---
+title: 团队协作
+description: 团队协作、项目管理、研发流程与效率工具资源。
+---
+
 <div align="center">
   <h1>Awesome-Favorites-List</h1>
 

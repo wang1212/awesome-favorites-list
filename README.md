@@ -1,3 +1,8 @@
+---
+title: 收藏列表
+description: 精选开源项目、网站、书籍、软件与开发资源，持续更新。
+---
+
 <div align="center">
   <h1>Awesome-Favorites-List</h1>
   

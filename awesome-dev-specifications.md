@@ -1,3 +1,8 @@
+---
+title: 技术规范
+description: 开发相关技术标准、规范与协议文档。
+---
+
 <div align="center">
   <h1>Awesome-Development-Technical-Standard-Specifications</h1>
 

@@ -1,3 +1,8 @@
+---
+title: 阅读
+description: 技术书籍、文章、期刊与阅读资源推荐。
+---
+
 <div align="center">
   <h1>Awesome-Reading-List</h1>
 

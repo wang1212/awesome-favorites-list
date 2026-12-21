@@ -1,3 +1,8 @@
+---
+title: Go
+description: Go 语言学习资源、开源库、框架与开发工具。
+---
+
 <div align="center">
   <h1>Awesome-Go-List</h1>
 

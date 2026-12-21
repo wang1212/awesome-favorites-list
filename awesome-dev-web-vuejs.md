@@ -1,3 +1,8 @@
+---
+title: Vue
+description: Vue.js 学习资源、生态库、组件与开发工具。
+---
+
 <div align="center">
   <h1>Awesome-Vue.JS-List</h1>
 

@@ -1,3 +1,8 @@
+---
+title: 开发资源
+description: 开发常用资源：工具、测试、AI 编程、编辑器与效率工具。
+---
+
 <div align="center">
   <h1>Awesome-Development-Resources</h1>
 

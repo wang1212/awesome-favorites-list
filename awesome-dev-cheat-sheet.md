@@ -1,3 +1,8 @@
+---
+title: 开发速查表
+description: 开发常用速查表、参考手册与知识清单。
+---
+
 <div align="center">
   <h1>Awesome-Development-Cheat-Sheet</h1>
 

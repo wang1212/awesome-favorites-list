@@ -1,3 +1,8 @@
+---
+title: AI 开发
+description: 人工智能与 AI 开发资源：机器学习、深度学习、大模型、AI 编程工具与开发框架。
+---
+
 <div align="center">
   <h1>Awesome-AI-Dev-List</h1>
 

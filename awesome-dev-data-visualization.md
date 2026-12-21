@@ -1,3 +1,8 @@
+---
+title: 数据可视化
+description: 数据可视化库、图表工具、可视化案例与学习资源。
+---
+
 <div align="center">
   <h1>Awesome-Data-Visualization-List</h1>
 
