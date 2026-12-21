@@ -8,7 +8,7 @@ const config: Config = {
   // favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://wang1212.github.io/',
+  url: 'https://wang1212.dev/',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/awesome-favorites-list/',
@@ -108,7 +108,7 @@ const config: Config = {
           items: [
             {
               label: 'My Blog',
-              href: 'https://wang1212.github.io/',
+              href: 'https://wang1212.dev/',
             },
           ],
         },
