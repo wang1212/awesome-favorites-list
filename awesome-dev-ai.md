@@ -102,6 +102,9 @@ _[Model Context Protocol](https://modelcontextprotocol.io/introduction) Resource
   - [Supergateway](https://github.com/supercorp-ai/supergateway) - 使用一个命令通过 SSE 或 WebSockets 运行基于 MCP stdio 的服务器。
   - [MCP Bundles (MCPB)](https://github.com/modelcontextprotocol/mcpb) - 包含本地 MCP 服务器和描述服务器及其功能的压缩包。
 
+- Servers
+  - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 免费零认证健康医疗远程 MCP 服务与开放目录（12 个只读 MCP 工具、60 个浏览器端循证临床计算器、52 套健康测验与 134,700+ 越南医疗机构数据，支持 15 种语言；仅作科普参考，Zero-PHI）。
+
 <details>
   <summary>Marketplace</summary>
 
