@@ -70,6 +70,7 @@ description: 精选开源项目、网站、书籍、软件与开发资源，持�
   - [ProductHunt](https://www.producthunt.com/) - 产品发布分享。
   - [Slant](https://www.slant.co/) - 搜索最佳实践。
   - [Ptable](https://ptable.com/?lang=zh) - 化学元素周期表。
+  - [号通查](https://524900.xyz/) - 号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引。
 
 - 密码生成器（Password generator）
   - [Avast](https://www.avast.com/random-password-generator) - 防病毒软件 Avast 提供。
