@@ -64,6 +64,7 @@ description: 精选开源项目、网站、书籍、软件与开发资源，持�
   - [DocTranslator](https://www.onlinedoctranslator.com/zh-CN/) - 在线文档翻译工具，以及 PDF 转 Word 无水印等。
   - [HiPDF](https://www.hipdf.com/) - PDF 在线处理工具。
   - [Smallpdf](https://smallpdf.com/cn) - PDF 在线处理工具，**提供 Chrome 扩展**。
+  - [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - MIT 开源免费在线 PDF 黑框涂黑漏字与元数据残留检测工具，纯浏览器本地运行，文件不上传服务器（含 25 组公开测试样本与 CLI）。
   - [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - 在浏览器本地将 Excel、CSV 或粘贴表格转换为 Markdown 表格，无需上传文件。
   - [FileOnTap](https://fileontap.com/heic-to-png/) - 免费在线图片格式转换（HEIC 转 PNG），浏览器端处理，文件不上传。
   - [AudioMass](https://audiomass.co/) - 音频文件在线编辑软件。
