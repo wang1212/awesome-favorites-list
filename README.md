@@ -70,6 +70,7 @@ description: 精选开源项目、网站、书籍、软件与开发资源，持�
   - [ProductHunt](https://www.producthunt.com/) - 产品发布分享。
   - [Slant](https://www.slant.co/) - 搜索最佳实践。
   - [Ptable](https://ptable.com/?lang=zh) - 化学元素周期表。
+  - [Bracketmade](https://bracketmade.com/) - 在线生成赛事对阵表（单败/双败淘汰、循环赛、瑞士制），16 队以内免费且无需注册，界面为英文。
 
 - 密码生成器（Password generator）
   - [Avast](https://www.avast.com/random-password-generator) - 防病毒软件 Avast 提供。
