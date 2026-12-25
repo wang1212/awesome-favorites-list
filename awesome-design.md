@@ -134,6 +134,7 @@ _Material Resources._
   - [fontfamily.io](http://fontfamily.io/) - 查看字体在各个平台的兼容性。
   - [Modern Font Stacks](https://modernfontstacks.com/) - 现代字体堆栈。
   - [uifonts](https://www.uifonts.app/) - 实时预览字体效果。
+  - [FontTry](https://fonttry.com/) - 免费商用字体在线预览工具，输入文字即可对比字形、检查缺字，并导出透明 PNG 标题。
   - [Everything Fonts](https://everythingfonts.com/) - 字体处理。
   - [cn-font-split](https://github.com/KonghaYao/cn-font-split) - 字体分割工具。
 
