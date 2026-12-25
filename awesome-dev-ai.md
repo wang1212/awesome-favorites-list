@@ -174,6 +174,7 @@ _Others._
 
 - [models.dev](https://models.dev/) - 不同 AI 模型的信息与能力统计。
 - [terminal-bench](https://www.tbench.ai/) - 终端环境中人工智能代理的基准测试。
+- [AITools](https://allaitools.app/) - 人工核验价格档位与发布日期的 AI 工具导航站（支持中英文），涵盖 18 个分类、替代品对比与免登录工具栈收藏。
 
 [`Go Top ↑`](#awesome-ai-dev-list)
 
