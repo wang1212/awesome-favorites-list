@@ -172,6 +172,7 @@ _（Recommend）国内可访问的**非官方**扩展商店：_
   - [SimilarSites](https://www.similarsites.com/) - 查询相似站点。（提供 Chrome 扩展）
   - [gifcap](https://gifcap.dev/) - 从屏幕录制制作 gif 动图。
   - [Deepl](https://www.deepl.com/translator) - 翻译。
+  - [True Cost Calculator (Is It Worth Buying)](https://isitworthbuying.org/tools/true-cost-calculator/) - 免费免登录的浏览器本地真实拥有成本计算器，核算 D2C 产品的 3 年总成本、结账隐性加购与单次使用成本。
 
 ### 任务看板
 
