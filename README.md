@@ -59,6 +59,7 @@ description: 精选开源项目、网站、书籍、软件与开发资源，持�
   - [Google Fonts](https://fonts.google.com/) - 免费开源的字体集合。
   - [Google Noto Fonts](https://www.google.com/get/noto/) - 免费可供所有人使用的，支持全球大部分语言的字体，**Google 发布**。
   - [Fontshare](https://www.fontshare.com/) - 可免费商用的字体集合。
+  - [Free Bubble Letters](https://freebubbleletters.org/) - 免费免登录在线泡泡字体与立体艺术字生成器，支持一键导出 PNG/SVG/PDF 供设计或打印使用。
   - [OfficePlus](http://www.officeplus.cn/) - Excel/Word/PPT 模板免费下载，**需登录微软帐号**。
   - [51ppt](http://www.51pptmoban.com/) - PPT 模板免费下载。
   - [DocTranslator](https://www.onlinedoctranslator.com/zh-CN/) - 在线文档翻译工具，以及 PDF 转 Word 无水印等。
