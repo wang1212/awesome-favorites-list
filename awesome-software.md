@@ -172,6 +172,7 @@ _（Recommend）国内可访问的**非官方**扩展商店：_
   - [SimilarSites](https://www.similarsites.com/) - 查询相似站点。（提供 Chrome 扩展）
   - [gifcap](https://gifcap.dev/) - 从屏幕录制制作 gif 动图。
   - [Deepl](https://www.deepl.com/translator) - 翻译。
+  - [GradeCalculator.top](https://gradecalculator.top/) - 免费免登录、零 Cookie 的 26 合一在线成绩与 GPA 计算器（支持加权期末、EZ Grader、成绩曲线及高校 GPA 换算）。
 
 ### 任务看板
 
