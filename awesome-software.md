@@ -172,6 +172,8 @@ _（Recommend）国内可访问的**非官方**扩展商店：_
   - [SimilarSites](https://www.similarsites.com/) - 查询相似站点。（提供 Chrome 扩展）
   - [gifcap](https://gifcap.dev/) - 从屏幕录制制作 gif 动图。
   - [Deepl](https://www.deepl.com/translator) - 翻译。
+  - [SpinWheelSocial](https://spinwheelsocial.com/) - 免费免登录 3D 随机转盘与 OBS 透明直播源工具，基于浏览器原生 Web Crypto CSPRNG。
+  - [SoundboardTap](https://soundboardtap.com/) - 免费免登录在线 Web Audio API 合成音效板与自定义音效台，支持离线导出 WAV。
 
 ### 任务看板
 
