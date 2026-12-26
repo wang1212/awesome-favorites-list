@@ -861,6 +861,7 @@ _Network Proxy._
     - [Clash Party](https://github.com/mihomo-party-org/mihomo-party) - **开源**。
   - Windows、MacOS、Linux、Android
     - [FlClash](https://github.com/chen08209/FlClash) - **开源**。
+    - [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - **开源免费**，集成免费 VPN 和免费代理工具。
   - Windows、MacOS、Android、iOS
     - [Karing](https://github.com/KaringX/karing) - **开源**。
   - Windows、MacOS、Linux、Android、iOS
