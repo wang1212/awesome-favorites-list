@@ -66,6 +66,7 @@ description: 精选开源项目、网站、书籍、软件与开发资源，持�
   - [Smallpdf](https://smallpdf.com/cn) - PDF 在线处理工具，**提供 Chrome 扩展**。
   - [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - 在浏览器本地将 Excel、CSV 或粘贴表格转换为 Markdown 表格，无需上传文件。
   - [FileOnTap](https://fileontap.com/heic-to-png/) - 免费在线图片格式转换（HEIC 转 PNG），浏览器端处理，文件不上传。
+  - [LabelPDF](https://labelpdf.app) - 免费矢量 PDF 标签与条码生成器（100% 免费、无付费墙、无需登录），支持 Avery 兼容模板、4x6 热敏快递单、Excel/CSV 批量套打与 0.1 mm 校准，纯浏览器本地处理不上传文件。
   - [AudioMass](https://audiomass.co/) - 音频文件在线编辑软件。
   - [ProductHunt](https://www.producthunt.com/) - 产品发布分享。
   - [Slant](https://www.slant.co/) - 搜索最佳实践。
