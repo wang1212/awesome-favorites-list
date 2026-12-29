@@ -64,6 +64,7 @@ description: 精选开源项目、网站、书籍、软件与开发资源，持�
   - [DocTranslator](https://www.onlinedoctranslator.com/zh-CN/) - 在线文档翻译工具，以及 PDF 转 Word 无水印等。
   - [HiPDF](https://www.hipdf.com/) - PDF 在线处理工具。
   - [Smallpdf](https://smallpdf.com/cn) - PDF 在线处理工具，**提供 Chrome 扩展**。
+  - [ChatProofPDF](https://chatproofpdf.com/) - 纯浏览器离线将 WhatsApp .txt/.zip 聊天导出转为带页码与 SHA-256 封面的 PDF/CSV，免注册不上传（免费 25 条样张，完整导出一次性付费）。
   - [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - 在浏览器本地将 Excel、CSV 或粘贴表格转换为 Markdown 表格，无需上传文件。
   - [FileOnTap](https://fileontap.com/heic-to-png/) - 免费在线图片格式转换（HEIC 转 PNG），浏览器端处理，文件不上传。
   - [AudioMass](https://audiomass.co/) - 音频文件在线编辑软件。
