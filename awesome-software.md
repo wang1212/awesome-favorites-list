@@ -598,6 +598,7 @@ _（Recommend）国内可访问的**非官方**扩展商店：_
 - [RustDesk](https://rustdesk.com/zh/) - **开源软件**。
 - [ToDesk](https://www.todesk.com/) - 个人用户免费。
 - [HopToDesk](https://www.hoptodesk.com/) - **免费开源软件**。
+- [FineDot](https://finedot.app/zh/) - 面向 Apple Silicon 的原生 Mac-to-Mac 远程桌面，支持局域网/Tailscale 点对点直连、4:2:2 10-bit 清晰文字、最高 120 Hz 滚动与原生输入法，被控端免费，**商业产品**（14 个活跃日试用 + 买断制）。
 
 ### 其它
 
